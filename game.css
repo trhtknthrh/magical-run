@@ -1425,3 +1425,7 @@ h3 {
   #spell{min-width:64px}
 }
 @media(max-width:500px){.shelves{top:-14px}.broomBadge,.grimoire{width:38px;height:38px}.shelves button{font-size:14px}}
+
+/* perf: keep fullscreen overlays on their own compositor layer */
+#vignette,#hud{transform:translateZ(0)}
+#score,#metres,#haul{font-variant-numeric:tabular-nums}
