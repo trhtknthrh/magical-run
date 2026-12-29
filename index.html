@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#061329">
+<title>Hogwarts • Magical Run · V6</title>
+<link rel="stylesheet" href="game.css?v=6.6">
+</head>
+<body>
+<canvas id="stage" aria-label="מסלול ריצה תלת־ממדי" hidden></canvas>
+<main id="home">
+ <div class="art"></div><div class="mist"></div><div id="embers"></div>
+ <header id="mainTop">
+  <div class="currency" dir="ltr">
+   <button class="balance" data-do="shop" aria-label="מטבעות וחנות"><i class="item coin"></i><b id="money">0</b></button>
+   <button class="balance" data-do="shop" aria-label="אבני חן וחנות"><i class="crystal"></i><b id="gems">0</b></button>
+  </div>
+  <div class="tools">
+   <button class="round" data-do="settings" aria-label="הגדרות" title="הגדרות" id="gear"></button>
+   <button class="round" data-do="mute" aria-label="השתקה" title="צליל" id="speaker"></button>
+  </div>
+ </header>
+ <section id="branding" dir="ltr">
+  <svg class="crown" viewBox="0 0 320 50" aria-hidden="true">
+   <g fill="none" stroke="#f9d477" stroke-width="1.2">
+    <path d="M0 33 Q87 31 125 24 Q146 22 160 3 Q174 22 195 24 Q233 31 320 33 M55 37 Q116 35 135 27 C140 25 139 30 145 29 M265 37 Q204 35 185 27 C180 25 181 30 175 29"/>
+    <path d="M141 24 Q152 21 160 7 Q168 21 179 24 Q167 29 160 44 Q153 29 141 24" fill="#17244b"/>
+   </g>
+   <g fill="#ffdf86"><path d="M160 0L163 20L181 24L163 27L160 49L157 27L139 24L157 20Z"/><path d="M111 21l5 5-5 6-5-6zM209 21l5 5-5 6-5-6z"/></g><circle cx="160" cy="24" r="3" fill="#fff"/>
+  </svg>
+  <h1 data-shadow="Hogwarts">Hogwarts</h1>
+  <div class="subtitle"><span></span>Magical Run<span></span></div>
+ </section>
+ <div class="actions">
+  <div class="startwrap">
+   <button data-do="start" id="launch"><span class="inner"><i class="play"></i><b>התחל משחק</b></span></button>
+   <i class="shine"></i>
+  </div>
+  <nav aria-label="תפריט ראשי">
+   <button data-do="heroes"><i class="item hat"></i><span>דמויות</span></button>
+   <button data-do="upgrades"><i class="item wand"></i><span>שדרוגים</span></button>
+   <button data-do="shop"><i class="item chest"></i><span>חנות</span></button>
+   <button data-do="quests"><i class="item scroll"></i><span>משימות</span><em id="ready" hidden></em></button>
+   <button data-do="medals"><i class="item cup"></i><span>הישגים</span></button>
+  </nav>
+ </div>
+</main>
+<section id="hud" hidden>
+ <div class="runTop">
+  <button class="round" id="pause" data-do="pause" aria-label="השהיה"><span class="pauseIcon"></span></button>
+  <div class="tally"><b id="score">0</b><small id="metres">0 מ׳</small></div>
+  <div class="balance"><i class="item coin"></i><b id="haul">0</b></div>
+ </div>
+ <div id="warning" hidden></div>
+ <div id="notice" hidden></div>
+ <div id="lumosBig" hidden>לומוס</div>
+ <div id="tips" hidden></div>
+ <div id="powers"></div>
+ <span id="fps" dir="ltr" hidden>FPS</span>
+ <button id="spell" data-do="spell" aria-label="הפעל גל הדף"><i class="item wand"></i><span id="percent"></span></button>
+</section>
+<div id="vignette" hidden></div>
+<section class="veil" id="modal" hidden><div id="page" role="dialog" aria-modal="true"></div></section>
+<div id="snack" hidden role="status"></div>
+<section id="loading" hidden><div class="loader"></div><b>הרכבת יוצאת לדרך</b></section>
+<input type="file" accept=".json,application/json" id="importer" hidden>
+<noscript>צריך לאפשר JavaScript כדי לשחק.</noscript>
+<script src="game.js?v=6.6"></script><script>if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{})</script></body>
+</html>
