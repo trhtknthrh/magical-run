@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#061329">
-<title>Hogwarts • Magical Run · V6.9</title>
-<link rel="stylesheet" href="game.css?v=6.9">
+<title>Hogwarts • Magical Run · V7</title>
+<link rel="stylesheet" href="game.css?v=7">
+<link rel="preload" as="image" href="art-wide.webp" media="(min-aspect-ratio: 11/10)">
+<link rel="preload" as="image" href="art-portrait.webp" media="(max-aspect-ratio: 11/10)">
 </head>
 <body>
 <canvas id="stage" aria-label="מסלול ריצה תלת־ממדי" hidden></canvas>
 <main id="home">
- <div class="art"></div><div class="mist"></div><div id="embers"></div>
+ <div class="art"></div><div class="contrast"></div><div id="embers"></div>
  <header id="mainTop">
   <div class="currency" dir="ltr">
    <button class="balance" data-do="shop" aria-label="מטבעות וחנות"><i class="item coin"></i><b id="money">0</b></button>
@@ -53,17 +55,18 @@
  </div>
  <div id="warning" hidden></div>
  <div id="notice" hidden></div>
- <div id="lumosBig" hidden>לומוס</div>
  <div id="tips" hidden></div>
  <div id="powers"></div>
  <span id="fps" dir="ltr" hidden>FPS</span>
  <button id="spell" data-do="spell" aria-label="הפעל גל הדף"><i class="item wand"></i><span id="percent"></span></button>
 </section>
 <div id="vignette" hidden></div>
+<div id="eclipse" hidden><b>לומוס</b></div>
 <section class="veil" id="modal" hidden><div id="page" role="dialog" aria-modal="true"></div></section>
 <div id="snack" hidden role="status"></div>
 <section id="loading" hidden><div class="loader"></div><b>הרכבת יוצאת לדרך</b></section>
 <input type="file" accept=".json,application/json" id="importer" hidden>
 <noscript>צריך לאפשר JavaScript כדי לשחק.</noscript>
-<script src="game.js?v=6.9"></script><script>if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{})</script></body>
+<script src="game.js?v=7"></script>
+<script>if("serviceWorker" in navigator&&location.protocol.startsWith("http"))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></body>
 </html>
