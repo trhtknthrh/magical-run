@@ -1413,3 +1413,9 @@ h3 {
 #lumosBig{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(72px,20vw,190px);font-weight:900;color:#ffe9a8;text-shadow:0 0 18px #ffcf5e,0 0 64px #ff9d2e,0 4px 0 #7a4a00;pointer-events:none;z-index:40;animation:lumosPulse 1s ease both}
 #lumosBig[hidden]{display:none}
 @keyframes lumosPulse{0%{opacity:0;transform:scale(.8)}25%{opacity:1;transform:scale(1.05)}70%{opacity:1}100%{opacity:.94;transform:scale(1)}}
+
+/* V6.7: no fog, instant touch */
+.mist{display:none!important}
+#stage{touch-action:none}
+*{-webkit-tap-highlight-color:transparent}
+button{transition-duration:.08s}
