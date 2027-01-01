@@ -1,21 +1,25 @@
 @font-face {
   font-family: Title;
-  src: url(font-title.woff2?v=901) format('woff2');
+  src: url(font-title.woff2?v=902) format('woff2');
+  font-display: swap;
   font-weight: 700;
 }
 @font-face {
   font-family: Sub;
-  src: url(font-sub.woff2?v=901) format('woff2');
+  src: url(font-sub.woff2?v=902) format('woff2');
+  font-display: swap;
   font-weight: 700;
 }
 @font-face {
   font-family: Heebo;
-  src: url(font-heebo400.woff2?v=901) format('woff2');
+  src: url(font-heebo400.woff2?v=902) format('woff2');
+  font-display: swap;
   font-weight: 400;
 }
 @font-face {
   font-family: Heebo;
-  src: url(font-heebo700.woff2?v=901) format('woff2');
+  src: url(font-heebo700.woff2?v=902) format('woff2');
+  font-display: swap;
   font-weight: 700 900;
 }
 :root {
@@ -110,7 +114,7 @@ p {
   overflow: hidden;
 }
 .art {
-  background: url(art-wide.webp?v=901) center 49% / cover no-repeat;
+  background: url(art-wide.webp?v=902) center 49% / cover no-repeat;
   z-index: -3;
 }
 .contrast {
@@ -227,7 +231,7 @@ p {
 }
 .item {
   display: inline-block;
-  background-image: url(items.webp?v=901);
+  background-image: url(items.webp?v=902);
   background-size: 300% 200%;
   background-repeat: no-repeat;
   vertical-align: middle;
@@ -560,7 +564,7 @@ nav button:hover .item {
 }
 @media (max-aspect-ratio: 11/10) {
   .art {
-    background-image: url(art-portrait.webp?v=901);
+    background-image: url(art-portrait.webp?v=902);
     background-size: 100% 100%;
   }
   .actions {

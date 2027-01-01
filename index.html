@@ -4,12 +4,13 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#061329">
 <title>רציף 9¾: המרדף</title>
-<link rel="stylesheet" href="game.css?v=901">
-<link rel="preload" as="image" href="art-wide.webp?v=901" media="(min-aspect-ratio: 11/10)">
-<link rel="preload" as="image" href="art-portrait.webp?v=901" media="(max-aspect-ratio: 11/10)">
-<link rel="preload" as="image" href="items.webp?v=901">
-<link rel="preload" as="image" href="sky.webp?v=901" fetchpriority="low">
-<link rel="preload" as="font" type="font/woff2" href="font-title.woff2?v=901" crossorigin>
+<link rel="stylesheet" href="game.css?v=902">
+<link rel="preload" as="image" href="art-wide.webp?v=902" media="(min-aspect-ratio: 11/10)">
+<link rel="preload" as="image" href="art-portrait.webp?v=902" media="(max-aspect-ratio: 11/10)">
+<link rel="preload" as="image" href="items.webp?v=902">
+<link rel="prefetch" as="image" href="sky.webp?v=902">
+<link rel="preload" as="script" href="game.js?v=902">
+<link rel="preload" as="font" type="font/woff2" href="font-title.woff2?v=902" crossorigin>
 </head>
 <body>
 <canvas id="stage" aria-label="מסלול ריצה תלת־ממדי" hidden></canvas>
@@ -70,7 +71,7 @@
 <section id="loading" hidden><div class="loader"></div><b>הרכבת יוצאת לדרך</b></section>
 <input type="file" accept=".json,application/json" id="importer" hidden>
 <noscript>צריך לאפשר JavaScript כדי לשחק.</noscript>
-<script defer src="game.js?v=901"></script>
+<script defer src="game.js?v=902"></script>
 <script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
 </body>
 </html>
