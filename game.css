@@ -1,21 +1,21 @@
 @font-face {
   font-family: Title;
-  src: url(font-title.woff2) format('woff2');
+  src: url(font-title.woff2?v=901) format('woff2');
   font-weight: 700;
 }
 @font-face {
   font-family: Sub;
-  src: url(font-sub.woff2) format('woff2');
+  src: url(font-sub.woff2?v=901) format('woff2');
   font-weight: 700;
 }
 @font-face {
   font-family: Heebo;
-  src: url(font-heebo400.woff2) format('woff2');
+  src: url(font-heebo400.woff2?v=901) format('woff2');
   font-weight: 400;
 }
 @font-face {
   font-family: Heebo;
-  src: url(font-heebo700.woff2) format('woff2');
+  src: url(font-heebo700.woff2?v=901) format('woff2');
   font-weight: 700 900;
 }
 :root {
@@ -110,7 +110,7 @@ p {
   overflow: hidden;
 }
 .art {
-  background: url(art-wide.webp) center 49% / cover no-repeat;
+  background: url(art-wide.webp?v=901) center 49% / cover no-repeat;
   z-index: -3;
 }
 .contrast {
@@ -227,7 +227,7 @@ p {
 }
 .item {
   display: inline-block;
-  background-image: url(items.webp);
+  background-image: url(items.webp?v=901);
   background-size: 300% 200%;
   background-repeat: no-repeat;
   vertical-align: middle;
@@ -337,7 +337,7 @@ h1::before {
     700 0.274em/1.18 Sub,
     Georgia,
     serif;
-  letter-spacing: 0.276em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   text-shadow: 0 0 12px #ffb53baa;
 }
@@ -560,7 +560,7 @@ nav button:hover .item {
 }
 @media (max-aspect-ratio: 11/10) {
   .art {
-    background-image: url(art-portrait.webp);
+    background-image: url(art-portrait.webp?v=901);
     background-size: 100% 100%;
   }
   .actions {
@@ -1429,3 +1429,7 @@ h3 {
 /* perf: keep fullscreen overlays on their own compositor layer */
 #vignette,#hud{transform:translateZ(0)}
 #score,#metres,#haul{font-variant-numeric:tabular-nums}
+
+/* perf: own compositor layers for overlays above WebGL canvas, identical visuals */
+
+

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#061329">
-<title>Hogwarts • Magical Run · V7</title>
-<link rel="stylesheet" href="game.css?v=71">
-<link rel="preload" as="image" href="art-wide.webp" media="(min-aspect-ratio: 11/10)">
-<link rel="preload" as="image" href="art-portrait.webp" media="(max-aspect-ratio: 11/10)">
-<link rel="preload" as="image" href="items.webp">
-<link rel="preload" as="image" href="sky.webp" fetchpriority="low">
-<link rel="preload" as="font" type="font/woff2" href="font-title.woff2" crossorigin>
+<title>רציף 9¾: המרדף</title>
+<link rel="stylesheet" href="game.css?v=901">
+<link rel="preload" as="image" href="art-wide.webp?v=901" media="(min-aspect-ratio: 11/10)">
+<link rel="preload" as="image" href="art-portrait.webp?v=901" media="(max-aspect-ratio: 11/10)">
+<link rel="preload" as="image" href="items.webp?v=901">
+<link rel="preload" as="image" href="sky.webp?v=901" fetchpriority="low">
+<link rel="preload" as="font" type="font/woff2" href="font-title.woff2?v=901" crossorigin>
 </head>
 <body>
 <canvas id="stage" aria-label="מסלול ריצה תלת־ממדי" hidden></canvas>
@@ -25,7 +25,7 @@
    <button class="round" data-do="mute" aria-label="השתקה" title="צליל" id="speaker"></button>
   </div>
  </header>
- <section id="branding" dir="ltr">
+ <section id="branding" dir="rtl">
   <svg class="crown" viewBox="0 0 320 50" aria-hidden="true">
    <g fill="none" stroke="#f9d477" stroke-width="1.2">
     <path d="M0 33 Q87 31 125 24 Q146 22 160 3 Q174 22 195 24 Q233 31 320 33 M55 37 Q116 35 135 27 C140 25 139 30 145 29 M265 37 Q204 35 185 27 C180 25 181 30 175 29"/>
@@ -33,8 +33,8 @@
    </g>
    <g fill="#ffdf86"><path d="M160 0L163 20L181 24L163 27L160 49L157 27L139 24L157 20Z"/><path d="M111 21l5 5-5 6-5-6zM209 21l5 5-5 6-5-6z"/></g><circle cx="160" cy="24" r="3" fill="#fff"/>
   </svg>
-  <h1 data-shadow="Hogwarts">Hogwarts</h1>
-  <div class="subtitle"><span></span>Magical Run<span></span></div>
+  <h1 data-shadow="רציף 9¾">רציף 9¾</h1>
+  <div class="subtitle"><span></span>המרדף<span></span></div>
  </section>
  <div class="actions">
   <div class="startwrap">
@@ -70,6 +70,7 @@
 <section id="loading" hidden><div class="loader"></div><b>הרכבת יוצאת לדרך</b></section>
 <input type="file" accept=".json,application/json" id="importer" hidden>
 <noscript>צריך לאפשר JavaScript כדי לשחק.</noscript>
-<script defer src="game.js?v=71"></script>
-<script>if("serviceWorker" in navigator&&location.protocol.startsWith("http"))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></body>
+<script defer src="game.js?v=901"></script>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
+</body>
 </html>
